@@ -1,0 +1,32 @@
+*{ box-sizing: border-box; margin: 0; padding: 0; }
+html,body{ height:100%; }
+body{
+font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+display:flex;
+align-items:center;
+justify-content:center;
+min-height:100vh;
+background: #fafafa;
+}
+
+
+.borda{
+display:inline-block;
+padding: 18px 28px;
+font-size: 2rem;
+font-weight: 600;
+border-top: 2px solid blue; 
+border-bottom: 2px solid yellow; 
+border-left: 2px dotted rgba(255,105,180,0.5); 
+border-right: 2px dotted black; 
+background: white;
+line-height: 1;
+}
+
+
+.borda{ border-left-style: dotted; border-right-style: dotted; }
+
+
+@media (max-width:420px){
+.borda{ font-size:1.4rem; padding:12px 18px; }
+}
